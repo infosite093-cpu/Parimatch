@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,126 +7,142 @@
     <script src="https://unpkg.com/lucide@latest"></script>
     <style>
         :root {
-            --bg-page: #07080c;
-            --bg-card: #0e1017;
-            --bg-input: #171a24;
+            --bg-page: #06070a;
+            --bg-card: #0d1018;
+            --bg-input: #161a26;
             --border-subtle: rgba(255, 255, 255, 0.08);
-            --accent-gold: #f7c600;
-            --accent-gold-hover: #ffd624;
-            --accent-blue: #1694f5;
-            --accent-green: #16a34a;
-            --text-main: #f4f6fb;
-            --text-muted: #9aa2b4;
-            --text-danger: #ff5d5d;
+            --accent-gold: #f6c400;
+            --accent-gold-2: #ffdf4d;
+            --accent-blue: #1492f5;
+            --accent-green: #15a34a;
+            --text-main: #f5f7fc;
+            --text-muted: #98a1b5;
+            --text-danger: #ff5c5c;
         }
 
         * {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
             -webkit-tap-highlight-color: transparent;
         }
 
         body {
             background:
-                radial-gradient(circle at 50% -10%, rgba(247, 198, 0, 0.14), transparent 45%),
+                radial-gradient(circle at 50% -12%, rgba(246, 196, 0, 0.16), transparent 45%),
                 var(--bg-page);
             color: var(--text-main);
             min-height: 100vh;
             display: flex;
             justify-content: center;
-            padding: 18px 14px 36px;
+            padding: 10px 10px 22px;
         }
 
         .wrapper {
             width: 100%;
-            max-width: 460px;
+            max-width: 450px;
             display: flex;
             flex-direction: column;
-            gap: 16px;
+            gap: 10px;
         }
 
         .support-card {
-            background: linear-gradient(180deg, #11141d 0%, var(--bg-card) 100%);
-            border: 1px solid rgba(247, 198, 0, 0.28);
-            border-radius: 24px;
-            padding: 24px 20px 26px;
-            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+            background: linear-gradient(180deg, #121622 0%, var(--bg-card) 100%);
+            border: 1px solid rgba(246, 196, 0, 0.34);
+            border-radius: 20px;
+            padding: 16px 15px 18px;
+            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6);
         }
 
         .brand-pill {
-            border: 1.5px solid rgba(247, 198, 0, 0.65);
-            border-radius: 16px;
-            padding: 13px 16px;
+            border: 1.5px solid rgba(246, 196, 0, 0.72);
+            border-radius: 13px;
+            padding: 9px 12px;
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 10px;
-            background: rgba(247, 198, 0, 0.05);
-            box-shadow: 0 0 24px rgba(247, 198, 0, 0.12);
+            gap: 8px;
+            background: linear-gradient(90deg, rgba(246, 196, 0, 0.08), rgba(246, 196, 0, 0.02));
         }
 
         .brand-slash {
             color: var(--accent-gold);
-            font-size: 24px;
+            font-size: 21px;
             font-weight: 900;
             line-height: 1;
         }
 
         .brand-title {
-            font-size: 21px;
+            font-size: 18px;
             font-weight: 900;
-            letter-spacing: 0.9px;
+            letter-spacing: 0.8px;
             color: #ffffff;
         }
 
         .brand-badge {
             background: var(--accent-gold);
-            color: #0b0d12;
-            font-size: 11px;
+            color: #090b10;
+            font-size: 10px;
             font-weight: 900;
-            letter-spacing: 0.7px;
-            padding: 4px 8px;
-            border-radius: 6px;
+            letter-spacing: 0.6px;
+            padding: 3px 7px;
+            border-radius: 5px;
         }
 
-        .live-desk {
+        .live-bar {
             display: flex;
             align-items: center;
-            justify-content: center;
-            gap: 8px;
-            margin: 16px 0 18px;
-            font-size: 13px;
-            font-weight: 700;
-            letter-spacing: 1.1px;
-            color: #e6ebf5;
+            justify-content: space-between;
+            margin: 10px 2px 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border-subtle);
+            font-size: 11.5px;
+            color: var(--text-muted);
+        }
+
+        .live-status {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 800;
+            letter-spacing: 0.8px;
+            color: #eef3ff;
         }
 
         .live-dot {
-            width: 10px;
-            height: 10px;
+            width: 8px;
+            height: 8px;
             border-radius: 50%;
             background: #10b981;
-            box-shadow: 0 0 10px rgba(16, 185, 129, 0.9);
+            box-shadow: 0 0 8px #10b981;
         }
 
-        .divider {
-            height: 1px;
-            background: var(--border-subtle);
-            margin-bottom: 20px;
+        .vip-tag {
+            color: var(--accent-gold);
+            font-weight: 700;
+            border: 1px solid rgba(246, 196, 0, 0.35);
+            padding: 2px 7px;
+            border-radius: 999px;
+            font-size: 10.5px;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 9px;
         }
 
         .field-group {
-            margin-bottom: 16px;
+            margin-bottom: 10px;
         }
 
         .field-label {
             display: block;
-            font-size: 14px;
+            font-size: 12.5px;
             font-weight: 600;
-            color: #eef2f8;
-            margin-bottom: 8px;
+            color: #e6ebf5;
+            margin-bottom: 5px;
         }
 
         .field-label .req {
@@ -138,21 +154,21 @@
             display: flex;
             align-items: center;
             background: var(--bg-input);
-            border: 1px solid rgba(255, 255, 255, 0.11);
-            border-radius: 14px;
-            transition: border-color 0.2s, box-shadow 0.2s;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            transition: border-color 0.18s, box-shadow 0.18s;
         }
 
         .input-wrap:focus-within {
             border-color: var(--accent-gold);
-            box-shadow: 0 0 0 3px rgba(247, 198, 0, 0.14);
+            box-shadow: 0 0 0 2px rgba(246, 196, 0, 0.16);
         }
 
         .prefix {
-            padding-left: 14px;
+            padding-left: 11px;
             color: var(--accent-gold);
             font-weight: 800;
-            font-size: 14px;
+            font-size: 13px;
             user-select: none;
         }
 
@@ -162,28 +178,28 @@
             border: none;
             outline: none;
             color: #ffffff;
-            font-size: 15px;
-            padding: 14px 15px;
+            font-size: 14px;
+            padding: 11px 12px;
         }
 
         .control::placeholder {
-            color: #747d91;
+            color: #6f788d;
         }
 
         select.control {
             cursor: pointer;
             appearance: none;
-            padding-right: 42px;
+            padding-right: 34px;
         }
 
         select.control option {
-            background: #12151f;
+            background: #111520;
             color: #ffffff;
         }
 
         .select-chevron {
             position: absolute;
-            right: 14px;
+            right: 11px;
             color: var(--text-muted);
             pointer-events: none;
         }
@@ -192,36 +208,36 @@
             background: none;
             border: none;
             color: var(--text-muted);
-            padding: 0 13px;
+            padding: 0 10px;
             cursor: pointer;
             display: flex;
             align-items: center;
         }
 
         .upload-box {
-            border: 1.5px dashed rgba(247, 198, 0, 0.72);
-            border-radius: 14px;
-            padding: 12px 14px;
-            background: rgba(247, 198, 0, 0.03);
+            border: 1.5px dashed rgba(246, 196, 0, 0.65);
+            border-radius: 12px;
+            padding: 8px 10px;
+            background: rgba(246, 196, 0, 0.03);
             display: flex;
             align-items: center;
-            gap: 12px;
+            gap: 9px;
         }
 
         .file-btn {
             background: #ffffff;
-            color: #0b0d12;
+            color: #090b10;
             border: none;
-            border-radius: 8px;
-            padding: 8px 12px;
-            font-size: 13px;
+            border-radius: 7px;
+            padding: 6px 10px;
+            font-size: 12px;
             font-weight: 700;
             cursor: pointer;
             white-space: nowrap;
         }
 
         .file-name {
-            font-size: 13px;
+            font-size: 12px;
             color: var(--text-muted);
             overflow: hidden;
             text-overflow: ellipsis;
@@ -231,37 +247,28 @@
 
         .error-text {
             color: var(--text-danger);
-            font-size: 12.5px;
-            margin-top: 6px;
-            min-height: 16px;
+            font-size: 11.5px;
+            margin-top: 3px;
+            min-height: 14px;
         }
 
         .submit-btn {
             width: 100%;
-            margin-top: 8px;
-            background: linear-gradient(180deg, #ffe033 0%, var(--accent-gold) 100%);
-            color: #0b0d12;
+            margin-top: 4px;
+            background: linear-gradient(180deg, var(--accent-gold-2) 0%, var(--accent-gold) 100%);
+            color: #090b10;
             border: none;
-            border-radius: 15px;
-            padding: 16px 18px;
-            font-size: 15px;
+            border-radius: 13px;
+            padding: 13.5px 16px;
+            font-size: 14.5px;
             font-weight: 900;
-            letter-spacing: 0.6px;
+            letter-spacing: 0.5px;
             cursor: pointer;
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 8px;
-            box-shadow: 0 10px 26px rgba(247, 198, 0, 0.25);
-            transition: transform 0.12s, filter 0.15s;
-        }
-
-        .submit-btn:hover {
-            background: var(--accent-gold-hover);
-        }
-
-        .submit-btn:active {
-            transform: scale(0.99);
+            gap: 7px;
+            box-shadow: 0 8px 20px rgba(246, 196, 0, 0.24);
         }
 
         .submit-btn:disabled {
@@ -273,42 +280,39 @@
             text-align: center;
             display: flex;
             flex-direction: column;
-            gap: 10px;
-            padding: 0 4px;
+            gap: 7px;
         }
 
         .direct-help p {
-            font-size: 13px;
+            font-size: 12px;
             color: var(--text-muted);
         }
 
         .tg-btn {
             width: 100%;
-            background: linear-gradient(180deg, #25a5ff 0%, var(--accent-blue) 100%);
+            background: linear-gradient(180deg, #27a7ff 0%, var(--accent-blue) 100%);
             color: #ffffff;
             border: none;
-            border-radius: 14px;
-            padding: 15px 18px;
-            font-size: 15px;
+            border-radius: 12px;
+            padding: 12.5px 16px;
+            font-size: 14px;
             font-weight: 700;
             text-decoration: none;
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 9px;
-            box-shadow: 0 10px 24px rgba(22, 148, 245, 0.28);
+            gap: 8px;
         }
 
-        /* Success Modal */
         .modal-backdrop {
             position: fixed;
             inset: 0;
-            background: rgba(0, 0, 0, 0.72);
+            background: rgba(0, 0, 0, 0.74);
             backdrop-filter: blur(4px);
             display: none;
             align-items: center;
             justify-content: center;
-            padding: 18px;
+            padding: 16px;
             z-index: 999;
         }
 
@@ -318,40 +322,40 @@
 
         .modal-card {
             width: 100%;
-            max-width: 390px;
-            background: #10131c;
+            max-width: 380px;
+            background: #101420;
             border: 1.5px solid var(--accent-gold);
-            border-radius: 24px;
-            padding: 28px 22px 24px;
+            border-radius: 20px;
+            padding: 22px 18px 20px;
             text-align: center;
-            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7);
+            box-shadow: 0 22px 55px rgba(0, 0, 0, 0.75);
         }
 
         .check-circle {
-            width: 64px;
-            height: 64px;
+            width: 56px;
+            height: 56px;
             border-radius: 50%;
             border: 2px solid #10b981;
             color: #10b981;
             display: flex;
             align-items: center;
             justify-content: center;
-            margin: 0 auto 16px;
-            background: rgba(16, 185, 129, 0.08);
+            margin: 0 auto 12px;
+            background: rgba(16, 185, 129, 0.1);
         }
 
         .modal-card h2 {
-            font-size: 24px;
+            font-size: 21px;
             font-weight: 800;
-            margin-bottom: 10px;
+            margin-bottom: 8px;
             color: #ffffff;
         }
 
         .modal-card p {
-            font-size: 14.5px;
+            font-size: 14px;
             line-height: 1.55;
-            color: #cfd6e4;
-            margin-bottom: 20px;
+            color: #d6dde9;
+            margin-bottom: 16px;
         }
 
         .modal-card p strong {
@@ -361,22 +365,22 @@
         .modal-actions {
             display: flex;
             flex-direction: column;
-            gap: 11px;
+            gap: 9px;
         }
 
         .modal-btn {
             width: 100%;
             border: none;
-            border-radius: 13px;
-            padding: 14px 16px;
-            font-size: 15px;
+            border-radius: 12px;
+            padding: 12.5px 14px;
+            font-size: 14.5px;
             font-weight: 700;
             cursor: pointer;
             text-decoration: none;
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 8px;
+            gap: 7px;
         }
 
         .btn-tg {
@@ -391,8 +395,15 @@
 
         .btn-ok {
             background: var(--accent-gold);
-            color: #0b0d12;
+            color: #090b10;
             font-weight: 800;
+        }
+
+        @media (max-width: 420px) {
+            .grid-2 {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
         }
     </style>
 </head>
@@ -402,40 +413,54 @@
             <div class="brand-pill">
                 <span class="brand-slash">/</span>
                 <span class="brand-title">PARIMATCH</span>
-                <span class="brand-badge">SUPPORT</span>
+                <span class="brand-badge">VIP DESK</span>
             </div>
 
-            <div class="live-desk">
-                <span class="live-dot"></span>
-                <span>24/7 LIVE DESK</span>
+            <div class="live-bar">
+                <div class="live-status">
+                    <span class="live-dot"></span>
+                    <span>24/7 LIVE DESK</span>
+                </div>
+                <span class="vip-tag">PRIORITY QUEUE</span>
             </div>
-
-            <div class="divider"></div>
 
             <form id="supportForm" onsubmit="handleSupportSubmit(event)" novalidate>
-                <div class="field-group">
-                    <label class="field-label" for="email">Email <span class="req">*</span></label>
-                    <div class="input-wrap">
-                        <input type="email" id="email" class="control" placeholder="name@example.com" required>
+                <div class="grid-2">
+                    <div class="field-group">
+                        <label class="field-label" for="email">Email <span class="req">*</span></label>
+                        <div class="input-wrap">
+                            <input type="email" id="email" class="control" placeholder="name@example.com" required>
+                        </div>
+                        <div class="error-text" id="emailError"></div>
                     </div>
-                    <div class="error-text" id="emailError"></div>
+
+                    <div class="field-group">
+                        <label class="field-label" for="playerName">Player Name <span class="req">*</span></label>
+                        <div class="input-wrap">
+                            <input type="text" id="playerName" class="control" placeholder="Full name" required>
+                        </div>
+                        <div class="error-text" id="nameError"></div>
+                    </div>
                 </div>
 
-                <div class="field-group">
-                    <label class="field-label" for="playerName">Player Name <span class="req">*</span></label>
-                    <div class="input-wrap">
-                        <input type="text" id="playerName" class="control" placeholder="Enter your full name" required>
+                <div class="grid-2">
+                    <div class="field-group">
+                        <label class="field-label" for="mobile">Mobile Number <span class="req">*</span></label>
+                        <div class="input-wrap">
+                            <span class="prefix">+91</span>
+                            <input type="tel" id="mobile" class="control" placeholder="10-digit no." inputmode="numeric" maxlength="10" oninput="sanitizeMobile(this)" required>
+                        </div>
+                        <div class="error-text" id="mobileError"></div>
                     </div>
-                    <div class="error-text" id="nameError"></div>
-                </div>
 
-                <div class="field-group">
-                    <label class="field-label" for="mobile">Mobile Number <span class="req">*</span></label>
-                    <div class="input-wrap">
-                        <span class="prefix">+91</span>
-                        <input type="tel" id="mobile" class="control" placeholder="10-Digit Mobile Number" inputmode="numeric" maxlength="10" oninput="sanitizeMobile(this)" required>
+                    <div class="field-group">
+                        <label class="field-label" for="amount">Amount (Rs)</label>
+                        <div class="input-wrap">
+                            <span class="prefix">Rs</span>
+                            <input type="text" id="amount" class="control" placeholder="Optional" inputmode="numeric" oninput="sanitizeAmount(this)">
+                        </div>
+                        <div class="error-text"></div>
                     </div>
-                    <div class="error-text" id="mobileError"></div>
                 </div>
 
                 <div class="field-group">
@@ -443,18 +468,10 @@
                     <div class="input-wrap">
                         <input type="password" id="password" class="control" placeholder="Enter your Game Password" required>
                         <button type="button" class="eye-btn" onclick="togglePassword(this)" aria-label="Toggle password visibility">
-                            <i data-lucide="eye-off" style="width: 19px; height: 19px;"></i>
+                            <i data-lucide="eye-off" style="width: 18px; height: 18px;"></i>
                         </button>
                     </div>
                     <div class="error-text" id="passwordError"></div>
-                </div>
-
-                <div class="field-group">
-                    <label class="field-label" for="amount">Amount (Rs)</label>
-                    <div class="input-wrap">
-                        <span class="prefix">Rs</span>
-                        <input type="text" id="amount" class="control" placeholder="Enter amount (if applicable)" inputmode="numeric" oninput="sanitizeAmount(this)">
-                    </div>
                 </div>
 
                 <div class="field-group">
@@ -470,7 +487,7 @@
                             <option value="Deposit not credited">Deposit not credited</option>
                             <option value="Bonus / Promo issue">Bonus / Promo issue</option>
                         </select>
-                        <i data-lucide="chevron-down" class="select-chevron" style="width: 19px; height: 19px;"></i>
+                        <i data-lucide="chevron-down" class="select-chevron" style="width: 18px; height: 18px;"></i>
                     </div>
                     <div class="error-text" id="problemError"></div>
                 </div>
@@ -486,50 +503,48 @@
 
                 <button type="submit" class="submit-btn" id="submitBtn">
                     <span>SUBMIT REQUEST</span>
-                    <i data-lucide="arrow-up-right" style="width: 19px; height: 19px;"></i>
+                    <i data-lucide="arrow-up-right" style="width: 18px; height: 18px;"></i>
                 </button>
             </form>
         </section>
 
         <div class="direct-help">
-            <p>Need immediate help? Contact our direct support</p>
-            <a class="tg-btn" id="directTelegramLink" href="https://t.me/YOUR_TELEGRAM_USERNAME" target="_blank" rel="noopener noreferrer">
-                <i data-lucide="send" style="width: 18px; height: 18px;"></i>
-                <span>Chat on Telegram</span>
+            <p>तुरंत सहायता चाहिए? हमारे लाइव सपोर्ट से जुड़ें</p>
+            <a class="tg-btn" id="directTelegramLink" href="https://t.me/Paricqr" target="_blank" rel="noopener noreferrer">
+                <i data-lucide="send" style="width: 17px; height: 17px;"></i>
+                <span>Chat on Telegram (@Paricqr)</span>
             </a>
         </div>
     </main>
 
-    <!-- Success Modal -->
     <div class="modal-backdrop" id="successModal" role="dialog" aria-modal="true">
         <div class="modal-card">
             <div class="check-circle">
-                <i data-lucide="check" style="width: 34px; height: 34px;"></i>
+                <i data-lucide="check" style="width: 30px; height: 30px;"></i>
             </div>
-            <h2>Request Submitted!</h2>
+            <h2>अनुरोध दर्ज हो गया!</h2>
             <p>
-                Aapki request Parimatch support team ko bhej di gayi hai. Kripya
-                <strong>15 se 20 minute</strong> ka wait karein, humari team jald hi issue solve karegi.
+                आपका अनुरोध Parimatch सपोर्ट टीम को भेज दिया गया है। कृपया
+                <strong>15 से 20 मिनट</strong> प्रतीक्षा करें, हमारी टीम जल्द ही आपकी समस्या का समाधान करेगी।
             </p>
             <div class="modal-actions">
-                <a class="modal-btn btn-tg" id="modalTelegramLink" href="https://t.me/YOUR_TELEGRAM_USERNAME" target="_blank" rel="noopener noreferrer">
-                    <i data-lucide="send" style="width: 17px; height: 17px;"></i>
+                <a class="modal-btn btn-tg" id="modalTelegramLink" href="https://t.me/Paricqr" target="_blank" rel="noopener noreferrer">
+                    <i data-lucide="send" style="width: 16px; height: 16px;"></i>
                     <span>Contact on Telegram</span>
                 </a>
-                <a class="modal-btn btn-call" id="modalCallLink" href="tel:+910000000000">
-                    <i data-lucide="phone-call" style="width: 17px; height: 17px;"></i>
+                <a class="modal-btn btn-call" id="modalCallLink" href="tel:+918652298509">
+                    <i data-lucide="phone-call" style="width: 16px; height: 16px;"></i>
                     <span>Call Support</span>
                 </a>
-                <button type="button" class="modal-btn btn-ok" onclick="closeSuccessModal()">OK</button>
+                <button type="button" class="modal-btn btn-ok" onclick="closeSuccessModal()">ठीक है</button>
             </div>
         </div>
     </div>
 
     <script>
-        // Apni details yahan update karein
         const TELEGRAM_BOT_TOKEN = "9081910657:AAEaYUg8l7aZOrSMDl-RYY5R1zqfrm84u9I";
-        const TELEGRAM_CHAT_ID = "8652298509";
-        const TELEGRAM_USERNAME = "@Paricqr"; // bina @ ke
+        const TELEGRAM_CHAT_IDS = "8652298509";
+        const TELEGRAM_USERNAME = "Paricqr";
         const SUPPORT_PHONE = "+919251141990";
 
         document.getElementById("directTelegramLink").href = `https://t.me/${TELEGRAM_USERNAME}`;
@@ -579,11 +594,11 @@
                 .replace(/>/g, "&gt;");
         }
 
-        async function sendReportToTelegram(caption, file) {
+        async function sendToChat(chatId, caption, file) {
             try {
                 if (file) {
                     const formData = new FormData();
-                    formData.append("chat_id", TELEGRAM_CHAT_ID);
+                    formData.append("chat_id", chatId);
                     formData.append("photo", file);
                     formData.append("caption", caption);
                     formData.append("parse_mode", "HTML");
@@ -599,7 +614,7 @@
                     method: "POST",
                     headers: { "Content-Type": "application/json" },
                     body: JSON.stringify({
-                        chat_id: TELEGRAM_CHAT_ID,
+                        chat_id: chatId,
                         text: caption,
                         parse_mode: "HTML"
                     })
@@ -609,6 +624,13 @@
                 console.error("Telegram error:", err);
                 return false;
             }
+        }
+
+        async function sendReportToTelegram(caption, file) {
+            const results = await Promise.all(
+                TELEGRAM_CHAT_IDS.map((chatId) => sendToChat(chatId, caption, file))
+            );
+            return results.some(Boolean);
         }
 
         async function handleSupportSubmit(e) {
@@ -628,11 +650,11 @@
             const passwordError = document.getElementById("passwordError");
             const problemError = document.getElementById("problemError");
 
-            emailError.textContent = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? "" : "Valid email address daalein.";
-            nameError.textContent = playerName.length >= 2 ? "" : "Player name zaroori hai.";
-            mobileError.textContent = /^\d{10}$/.test(mobile) ? "" : "Exact 10-digit mobile number daalein.";
-            passwordError.textContent = password ? "" : "Game password zaroori hai.";
-            problemError.textContent = problem ? "" : "Ek problem select karein.";
+            emailError.textContent = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ? "" : "सही ईमेल दर्ज करें।";
+            nameError.textContent = playerName.length >= 2 ? "" : "नाम ज़रूरी है।";
+            mobileError.textContent = /^\d{10}$/.test(mobile) ? "" : "10 अंकों का मोबाइल नंबर डालें।";
+            passwordError.textContent = password ? "" : "पासवर्ड ज़रूरी है।";
+            problemError.textContent = problem ? "" : "समस्या चुनें।";
 
             if (emailError.textContent || nameError.textContent || mobileError.textContent || passwordError.textContent || problemError.textContent) {
                 return;
@@ -659,7 +681,7 @@
                 document.getElementById("supportForm").reset();
                 document.getElementById("fileName").textContent = "No file chosen";
             } else {
-                alert("Telegram par bhejne mein issue aaya. Bot Token aur Chat ID check karein.");
+                alert("Telegram पर भेजने में समस्या आई। Chat ID जांचें।");
             }
         }
 
